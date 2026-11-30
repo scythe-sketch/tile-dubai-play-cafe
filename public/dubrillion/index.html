@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dubrillion · the daily Dubai climb</title>
+<meta name="description" content="7 prompts. 25 seconds each. Rare answers climb higher.">
+<meta property="og:title" content="Dubrillion · the daily Dubai climb">
+<meta property="og:description" content="7 prompts. 25 seconds each. Rare answers climb higher.">
+<meta property="og:url" content="https://tiledubai.com/dubrillion/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#050a14">
+<style>html,body{margin:0;height:100%;background:#050a14;overflow:hidden}iframe{position:fixed;inset:0;width:100vw;height:100dvh;border:0}</style>
+</head>
+<body>
+<iframe id="g" title="Dubrillion" allow="clipboard-write; web-share; autoplay"></iframe>
+<script>
+var pid; try { pid = localStorage.getItem('dub_pid'); if (!pid) { pid = crypto.randomUUID(); localStorage.setItem('dub_pid', pid); } } catch (e) { pid = ''; }
+document.getElementById('g').src = 'https://dubrillion.lovable.app/' + (pid ? '?pid=' + pid : '');
+</script>
+</body>
+</html>

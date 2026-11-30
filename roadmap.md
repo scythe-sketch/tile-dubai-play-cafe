@@ -5,7 +5,8 @@
 - [x] Verify game/menu switching, scroll effects, and small-screen layout.
 - [x] Add the weekly "tile stack" challenge: server-verified scores, prize terms, leaderboard.
 
-- [ ] decide: let players change nickname (awaiting user answer)
+- [x] keep nicknames permanent; no self-service changes
 - [x] admin moderation page at /admin
 - [x] best unsaved round is the one saved on sign-up
 - [x] fix the google search description (stiff copy, shows &#39;, "AED 30* per person")
+- [x] make /dubrillion/ a standalone page and add the GitHub Pages SPA fallback
