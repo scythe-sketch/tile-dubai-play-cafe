@@ -10,7 +10,7 @@
   --accent:100 24% 54%; --accent-foreground:140 8% 8%; --destructive:0 70% 48%; --destructive-foreground:45 35% 93%;
   --border:100 12% 78%; --input:100 12% 78%; --ring:100 24% 54%; --radius:1rem;
   --cream:45 35% 93%; --cream-dark:45 28% 89%; --sage:100 24% 54%; --sage-light:100 20% 81%; --sage-muted:100 15% 65%; --forest:100 24% 44%; --matcha:100 24% 54%; --warm-brown:29 39% 55%;
-  --tile-charcoal:140 8% 8%; --tile-surface:132 8% 12%; --tile-cream:45 35% 93%; --tile-wood:29 39% 55%; --tile-muted:97 10% 73%;
+  --tile-charcoal:140 8% 8%; --tile-surface:132 8% 12%; --tile-cream:45 35% 93%; --tile-wood:29 39% 55%; --tile-muted:97 10% 73%; --gold:43 78% 58%;
   --shadow-soft:0 4px 20px hsl(var(--tile-charcoal) / .06); --shadow-medium:0 8px 40px hsl(var(--tile-charcoal) / .12); --shadow-glow:0 0 24px hsl(var(--primary) / .35);
   --gradient-hero:none; --gradient-section:none; --gradient-card:none;
  }
@@ -271,3 +271,7 @@
 /* the play link in the menu bar stands out in a lighter green */
 .site-nav a.nav-play { color: hsl(var(--primary)); font-weight: 700; filter: brightness(1.35); }
 .site-nav a.nav-play:hover { filter: brightness(1.6); }
+
+/* the dubrillion link is gold so it reads as its own thing */
+.site-nav a.nav-dubrillion,.footer-main nav a.nav-dubrillion { color:hsl(var(--gold)); font-weight:700; }
+.site-nav a.nav-dubrillion:hover,.footer-main nav a.nav-dubrillion:hover { color:hsl(var(--gold)); filter:brightness(1.15); }
