@@ -277,3 +277,13 @@
 /* the dubrillion link is gold so it reads as its own thing */
 .site-nav a.nav-dubrillion,.footer-main nav a.nav-dubrillion { color:hsl(var(--gold)); font-weight:700; }
 .site-nav a.nav-dubrillion:hover,.footer-main nav a.nav-dubrillion:hover { color:hsl(var(--gold)); filter:brightness(1.15); }
+
+.dub-promo-band { padding:56px 0; }
+.dub-promo { display:flex; align-items:center; justify-content:space-between; gap:32px; padding:34px 38px; border:1px solid hsl(var(--gold)); border-radius:20px; background:hsl(var(--card)); text-decoration:none; transition:transform .2s, box-shadow .2s; }
+.dub-promo:hover { transform:translateY(-2px); box-shadow:0 0 24px hsl(var(--gold) / .25); }
+.dub-promo h2 { font-size:44px; margin:0 0 10px; }
+.dub-promo .hero-eyebrow { margin-bottom:14px; }
+.dub-promo-copy { color:hsl(var(--muted-foreground)); font-size:15px; line-height:1.7; max-width:520px; }
+.dub-promo-cta { display:inline-flex; align-items:center; gap:8px; flex-shrink:0; padding:14px 26px; border-radius:12px; background:hsl(var(--gold)); color:hsl(var(--tile-charcoal)); font-weight:700; font-size:14px; }
+.dub-promo-cta svg { width:18px; height:18px; }
+@media(max-width:768px) { .dub-promo { flex-direction:column; align-items:flex-start; padding:24px; gap:20px; } .dub-promo h2 { font-size:34px; } .dub-promo-cta { width:100%; justify-content:center; } }
