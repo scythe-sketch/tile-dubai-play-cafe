@@ -10,3 +10,5 @@
 - [x] best unsaved round is the one saved on sign-up
 - [x] fix the google search description (stiff copy, shows &#39;, "AED 30* per person")
 - [x] make /dubrillion/ a standalone page and add the GitHub Pages SPA fallback
+- [x] rename tile stack links to play stack and add the gold homepage dubrillion button
+- [x] use dubrillion's official game card for its social preview without changing the subpage layout

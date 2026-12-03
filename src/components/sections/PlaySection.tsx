@@ -91,7 +91,7 @@ export const PlaySection = () => {
             {nicknameNote}
           </p>
           <Button size="lg" className="play-cta" onClick={() => setOpen(true)}>
-            Play tile stack <Play />
+            play stack <Play />
           </Button>
         </div>
         <div className="play-preview">

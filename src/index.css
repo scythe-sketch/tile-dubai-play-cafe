@@ -50,8 +50,10 @@
 .neon-square { display:inline-block; width:10px; height:10px; border:1px solid hsl(var(--primary)); border-radius:2px; box-shadow:var(--shadow-glow); flex-shrink:0; }
 .hero h1 { font-size:98px; line-height:.9; font-weight:800; margin:0 0 26px; }
 .hero-subline { color:hsl(var(--muted-foreground)); font-size:15px; line-height:1.8; max-width:440px; }
-.hero-buttons { display:flex; gap:12px; margin:28px 0 34px; }
+.hero-buttons { display:flex; flex-wrap:wrap; gap:12px; margin:28px 0 34px; }
 .hero-buttons a { font-size:13px; padding-inline:25px; }
+.hero-buttons a.hero-dubrillion { flex:0 1 100%; max-width:440px; height:auto; min-height:48px; padding-block:12px; white-space:normal; text-align:center; border-color:hsl(var(--gold)); background:hsl(var(--gold)); color:hsl(var(--tile-charcoal)); }
+.hero-buttons a.hero-dubrillion:hover { background:hsl(var(--gold) / .85); }
 .hero-facts { display:flex; flex-wrap:wrap; gap:19px; color:hsl(var(--muted-foreground)); font-size:10px; }
 .hero-facts span { display:flex; align-items:center; gap:6px; }
 .hero-facts svg { width:14px; height:14px; color:hsl(var(--primary)); }
